@@ -1,8 +1,9 @@
-<h1 align="center">ONE RMUTL Platform</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rmutl-arit/.github/main/profile/assets/one-rmutl-banner.png" width="100%" alt="ONE RMUTL Platform — RMUTL ARIT Software Development Team">
+</p>
 
 <p align="center">
-  <strong>RMUTL ARIT · Software Development Team</strong><br>
-  Digital Systems, Data &amp; Services for a Digital University
+  <strong>Digital Systems, Data &amp; Services for a Digital University</strong>
 </p>
 
 <p align="center">
@@ -76,12 +77,56 @@
 
 ### Technology Stack
 
-| ด้าน | เทคโนโลยีตัวอย่าง |
-| --- | --- |
-| Frontend | HTML, CSS, JavaScript, Vue.js, Nuxt |
-| Backend | PHP, CodeIgniter, Laravel, Go |
-| Database | MySQL |
-| DevOps & Infrastructure | Git, Docker, Linux |
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <strong>Frontend</strong><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" title="HTML5">
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" title="CSS3">
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript">
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vuejs/vuejs-original.svg" width="42" height="42" alt="Vue.js" title="Vue.js">
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/nuxtjs/nuxtjs-original.svg" width="42" height="42" alt="Nuxt" title="Nuxt">
+      <br><br>
+      HTML5 &middot; CSS3 &middot; JavaScript &middot; Vue.js &middot; Nuxt
+    </td>
+    <td align="center" valign="top" width="50%">
+      <strong>Backend</strong><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/php/php-original.svg" width="42" height="42" alt="PHP" title="PHP">
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/codeigniter/codeigniter-plain.svg" width="42" height="42" alt="CodeIgniter" title="CodeIgniter">
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/laravel/laravel-original.svg" width="42" height="42" alt="Laravel" title="Laravel">
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/go/go-original.svg" width="42" height="42" alt="Go" title="Go">
+      <br><br>
+      PHP &middot; CodeIgniter &middot; Laravel &middot; Go
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <strong>Database</strong><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL" title="MySQL">
+      <br><br>
+      MySQL
+    </td>
+    <td align="center" valign="top" width="50%">
+      <strong>DevOps &amp; Infrastructure</strong><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git">
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" title="Docker">
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/linux/linux-original.svg" width="42" height="42" alt="Linux" title="Linux">
+      <br><br>
+      Git &middot; Docker &middot; Linux
+    </td>
+  </tr>
+</table>
+
+<sub>Technology icons by <a href="https://devicon.dev/">Devicon</a>.</sub>
 
 ### Software Engineering Standards
 
