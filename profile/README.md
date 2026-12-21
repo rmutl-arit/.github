@@ -45,9 +45,11 @@
 
 เลือกหมวดหมู่บริการดิจิทัลของ มทร.ล้านนา เพื่อเข้าใช้งานระบบที่ต้องการ
 
-**32 รายการ · 7 หมวดหมู่**
+**43 รายการ · 7 หมวดหมู่**
 
-[ศูนย์บริการและการช่วยเหลือ (4)](#services-access-support) · [การศึกษาและกิจกรรมนักศึกษา (6)](#services-academic) · [บุคลากรและเงินเดือน (5)](#services-human-resources) · [การเงินและจัดซื้อจัดจ้าง (3)](#services-finance) · [งานสำนักงานและทรัพยากร (5)](#services-administration) · [ข้อมูล วิจัย และประกันคุณภาพ (5)](#services-data-research) · [เครื่องมือดิจิทัล (4)](#services-tools)
+ครอบคลุม 35 บริการจาก [RMUTL e-Service](https://e-service.rmutl.ac.th/) ที่ตรวจสอบเมื่อวันที่ 21 ธันวาคม 2569 รวมถึงระบบบริการอื่นของมหาวิทยาลัย
+
+[ศูนย์บริการและการช่วยเหลือ (5)](#services-access-support) · [การศึกษาและกิจกรรมนักศึกษา (10)](#services-academic) · [บุคลากรและเงินเดือน (5)](#services-human-resources) · [การเงินและจัดซื้อจัดจ้าง (3)](#services-finance) · [งานสำนักงานและทรัพยากร (6)](#services-administration) · [ข้อมูล วิจัย และประกันคุณภาพ (6)](#services-data-research) · [เครื่องมือดิจิทัล (8)](#services-tools)
 
 <a name="services-access-support"></a>
 
@@ -100,9 +102,9 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" colspan="2">
+    <td align="center" valign="top" width="50%">
       <br>
-      <a href="https://help.rmutl.ac.th/">
+      <a href="https://help.rmutl.ac.th/index.php?a=add">
         <img src="https://api.iconify.design/lucide/headset.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
         <strong>RMUTL Help Desk</strong>
@@ -110,7 +112,22 @@
       <br><br>
       แจ้งปัญหา ติดตามการแก้ไข และเข้าถึงคู่มือการใช้งานด้านไอที
       <br><br>
-      <a href="https://help.rmutl.ac.th/"><strong>แจ้งปัญหา / ติดตามผล &rarr;</strong></a>
+      <a href="https://help.rmutl.ac.th/index.php?a=add"><strong>แจ้งปัญหา &rarr;</strong></a>
+      &middot;
+      <a href="https://help.rmutl.ac.th/">ติดตามผล / คู่มือ</a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://noc.chiangrai.rmutl.ac.th/help/index.php?a=add">
+        <img src="https://api.iconify.design/lucide/life-buoy.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>แจ้งปัญหาการใช้งาน เชียงราย</strong>
+      </a>
+      <br><br>
+      รับแจ้งและติดตามปัญหาด้านไอทีสำหรับ มทร.ล้านนา เชียงราย
+      <br><br>
+      <a href="https://noc.chiangrai.rmutl.ac.th/help/index.php?a=add"><strong>แจ้งปัญหาไอทีเชียงราย &rarr;</strong></a>
       <br><br>
     </td>
   </tr>
@@ -126,7 +143,7 @@
   <tr>
     <td align="center" valign="top" width="50%">
       <br>
-      <a href="https://reg.rmutl.ac.th/">
+      <a href="https://regis.rmutl.ac.th/">
         <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
         <strong>RMUTL Regis</strong>
@@ -134,7 +151,7 @@
       <br><br>
       ระบบทะเบียนกลาง ลงทะเบียนเรียน และข้อมูลด้านการศึกษา
       <br><br>
-      <a href="https://reg.rmutl.ac.th/"><strong>เข้าสู่ระบบทะเบียน &rarr;</strong></a>
+      <a href="https://regis.rmutl.ac.th/"><strong>เข้าสู่ระบบทะเบียน &rarr;</strong></a>
       <br><br>
     </td>
     <td align="center" valign="top" width="50%">
@@ -204,6 +221,62 @@
       แพลตฟอร์ม e-Learning สำหรับการจัดการเรียนการสอนและสื่อการเรียนรู้ออนไลน์
       <br><br>
       <a href="https://education.rmutl.ac.th/"><strong>เข้าสู่ระบบ RMUTL Education &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://roc.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/circle-play.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL OPEN COURSE (ROC)</strong>
+      </a>
+      <br><br>
+      เรียนรู้รายวิชาออนไลน์แบบเปิดและพัฒนาทักษะด้วยตนเอง สำหรับทุกกลุ่มผู้เรียน
+      <br><br>
+      <a href="https://roc.rmutl.ac.th/"><strong>สำรวจคอร์สเรียน ROC &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://lms.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/presentation.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>LMS RMUTL</strong>
+      </a>
+      <br><br>
+      ศูนย์การเรียนการสอนออนไลน์สำหรับรายวิชา เอกสาร และสื่อการเรียนรู้
+      <br><br>
+      <a href="https://lms.rmutl.ac.th/"><strong>เข้าสู่ระบบ LMS &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://admission.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/user-round-plus.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Admission</strong>
+      </a>
+      <br><br>
+      สมัครเข้าศึกษาต่อและติดตามการรับสมัครนักศึกษาใหม่ทุกเขตพื้นที่
+      <br><br>
+      <a href="https://admission.rmutl.ac.th/"><strong>เข้าสู่ระบบรับสมัครนักศึกษา &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://autolib.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/library-big.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>ห้องสมุดอัตโนมัติ (Auto Lib)</strong>
+      </a>
+      <br><br>
+      สืบค้นหนังสือและทรัพยากรสารสนเทศของห้องสมุดผ่านระบบ OPAC
+      <br><br>
+      <a href="https://autolib.rmutl.ac.th/"><strong>สืบค้นทรัพยากรห้องสมุด &rarr;</strong></a>
       <br><br>
     </td>
   </tr>
@@ -405,7 +478,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" colspan="2">
+    <td align="center" valign="top" width="50%">
       <br>
       <a href="https://booking.rmutl.ac.th/">
         <img src="https://api.iconify.design/lucide/door-open.svg?color=%23b98030" width="48" height="48" alt="">
@@ -416,6 +489,19 @@
       ค้นหา จองห้องเรียน ห้องประชุม และห้องสำหรับกิจกรรมต่าง ๆ ของมหาวิทยาลัย
       <br><br>
       <a href="https://booking.rmutl.ac.th/"><strong>เข้าสู่ระบบจองห้อง &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://service.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/wrench.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>แจ้งซ่อม (อาคารสถานที่)</strong>
+      </a>
+      <br><br>
+      แจ้งซ่อมอาคารสถานที่และติดตามการดำเนินงาน เช่น ไฟฟ้า ประปา และเครื่องปรับอากาศ
+      <br><br>
+      <a href="https://service.rmutl.ac.th/"><strong>แจ้งซ่อมอาคารสถานที่ &rarr;</strong></a>
       <br><br>
     </td>
   </tr>
@@ -444,7 +530,7 @@
     </td>
     <td align="center" valign="top" width="50%">
       <br>
-      <a href="https://pts.rmutl.ac.th/">
+      <a href="https://pts.rmutl.ac.th/login">
         <img src="https://api.iconify.design/lucide/target.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
         <strong>PTS RMUTL</strong>
@@ -452,7 +538,7 @@
       <br><br>
       ติดตามผลการดำเนินงานตามยุทธศาสตร์ของมหาวิทยาลัยและ คตป.
       <br><br>
-      <a href="https://pts.rmutl.ac.th/"><strong>เข้าสู่ระบบ PTS &rarr;</strong></a>
+      <a href="https://pts.rmutl.ac.th/login"><strong>เข้าสู่ระบบ PTS &rarr;</strong></a>
       <br><br>
     </td>
   </tr>
@@ -485,7 +571,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" colspan="2">
+    <td align="center" valign="top" width="50%">
       <br>
       <a href="https://iqa.rmutl.ac.th/">
         <img src="https://api.iconify.design/lucide/clipboard-check.svg?color=%23b98030" width="48" height="48" alt="">
@@ -496,6 +582,19 @@
       ระบบสารสนเทศเพื่อการดำเนินงานและติดตามการประกันคุณภาพการศึกษา
       <br><br>
       <a href="https://iqa.rmutl.ac.th/"><strong>เข้าสู่ระบบ IQA &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://bpm.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/workflow.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>BPM RMUTL</strong>
+      </a>
+      <br><br>
+      ระบบบริหารจัดการโครงการและแผน รองรับการวางแผนงบประมาณและติดตามแผนปฏิบัติราชการ
+      <br><br>
+      <a href="https://bpm.rmutl.ac.th/"><strong>เข้าสู่ระบบ BPM &rarr;</strong></a>
       <br><br>
     </td>
   </tr>
@@ -539,7 +638,7 @@
   <tr>
     <td align="center" valign="top" width="50%">
       <br>
-      <a href="https://phonebook.rmutl.ac.th/">
+      <a href="https://e-service.rmutl.ac.th/phonebook">
         <img src="https://api.iconify.design/lucide/book-user.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
         <strong>RMUTL Phonebook</strong>
@@ -547,7 +646,7 @@
       <br><br>
       ค้นหาเบอร์โทรศัพท์ อีเมล และข้อมูลติดต่อหน่วยงานภายในมหาวิทยาลัย
       <br><br>
-      <a href="https://phonebook.rmutl.ac.th/"><strong>ค้นหาสมุดโทรศัพท์ &rarr;</strong></a>
+      <a href="https://e-service.rmutl.ac.th/phonebook"><strong>ค้นหาสมุดโทรศัพท์ &rarr;</strong></a>
       <br><br>
     </td>
     <td align="center" valign="top" width="50%">
@@ -564,6 +663,62 @@
       <br><br>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://m365.cloud.microsoft/apps/">
+        <img src="https://api.iconify.design/lucide/panels-top-left.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>Microsoft 365</strong>
+      </a>
+      <br><br>
+      ชุดเครื่องมือสำนักงานและการทำงานร่วมกันบนคลาวด์ เช่น Word, Excel, PowerPoint, Teams และ OneDrive
+      <br><br>
+      <a href="https://m365.cloud.microsoft/apps/"><strong>เปิด Microsoft 365 &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://outlook.cloud.microsoft/mail/">
+        <img src="https://api.iconify.design/lucide/mail.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Mail Outlook</strong>
+      </a>
+      <br><br>
+      บริการอีเมลมหาวิทยาลัยสำหรับนักศึกษาและบุคลากรผ่าน Microsoft Outlook
+      <br><br>
+      <a href="https://outlook.cloud.microsoft/mail/"><strong>เปิดอีเมล RMUTL &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://m365.cloud.microsoft/chat">
+        <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>Copilot 365</strong>
+      </a>
+      <br><br>
+      ผู้ช่วย AI ของ Microsoft 365 สำหรับสรุปข้อมูล ร่างเอกสาร และสนับสนุนการทำงาน
+      <br><br>
+      <a href="https://m365.cloud.microsoft/chat"><strong>เข้าใช้ Copilot 365 &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://download.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/download.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Software Download</strong>
+      </a>
+      <br><br>
+      ศูนย์ดาวน์โหลดซอฟต์แวร์ลิขสิทธิ์ที่มหาวิทยาลัยจัดให้แก่นักศึกษาและบุคลากร
+      <br><br>
+      <a href="https://download.rmutl.ac.th/"><strong>เข้าสู่ศูนย์ดาวน์โหลด &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
 </table>
 
 [กลับไปเลือกหมวดหมู่ ↑](#digital-services)
@@ -574,11 +729,11 @@
 
 | กลุ่มระบบ | ตัวอย่าง |
 | --- | --- |
-| Academic & Learning | ระบบทะเบียนกลาง (Regis), SIS RMUTL, e-Regis, Moodle, RMUTL Education, e-Jobs, ระบบภาระงานสอน |
+| Academic & Learning | ระบบทะเบียนกลาง (Regis), SIS RMUTL, e-Regis, Moodle, RMUTL Education, LMS, ROC, Admission, Auto Lib, e-Jobs, ระบบภาระงานสอน |
 | Human Resources | HR, Payroll, e-Profile, RMUTL Check-in, IDP |
-| Administration & Finance | Lanna e-Office, e-Asset, e-Expense, e-GP, e-Reserve, Booking RMUTL, e-Finance (แผนพัฒนา), e-Post |
-| Research & Strategy | e-Research, e-IP, PTS RMUTL, IQA |
-| Web & Digital Tools | Web CMS, RMUTL Phonebook, URL Shortener, QR Code Generator, Q-Print |
+| Administration & Finance | Lanna e-Office, e-Asset, e-Expense, e-GP, e-Reserve, Booking RMUTL, Building Service, e-Finance (แผนพัฒนา), e-Post |
+| Research & Strategy | e-Research, e-IP, PTS RMUTL, IQA, BPM |
+| Web & Digital Tools | Web CMS, RMUTL Phonebook, URL Shortener, QR Code Generator, Q-Print, Microsoft 365, Mail Outlook, Copilot 365, Software Download |
 
 [เข้าสู่ศูนย์รวมบริการทั้งหมด (RMUTL e-Service) →](https://e-service.rmutl.ac.th/)
 
