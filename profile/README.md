@@ -12,7 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://e-service.rmutl.ac.th/"><strong>Digital Services</strong></a>
+  <a href="#digital-services"><strong>Digital Services</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://e-service.rmutl.ac.th/">e-Service Portal</a>
   &nbsp;·&nbsp;
   <a href="https://dev.rmutl.ac.th/"><strong>Dev Team Profile</strong></a>
   &nbsp;·&nbsp;
@@ -41,9 +43,17 @@
 
 ## Digital Services
 
-เลือกบริการดิจิทัลของ มทร.ล้านนา เพื่อเข้าใช้งานระบบที่ต้องการ
+เลือกหมวดหมู่บริการดิจิทัลของ มทร.ล้านนา เพื่อเข้าใช้งานระบบที่ต้องการ
 
-<table>
+**27 รายการ · 7 หมวดหมู่**
+
+[ศูนย์บริการและการช่วยเหลือ (4)](#services-access-support) · [การศึกษาและกิจกรรมนักศึกษา (2)](#services-academic) · [บุคลากรและเงินเดือน (5)](#services-human-resources) · [การเงินและจัดซื้อจัดจ้าง (3)](#services-finance) · [งานสำนักงานและทรัพยากร (4)](#services-administration) · [ข้อมูล วิจัย และประกันคุณภาพ (5)](#services-data-research) · [เครื่องมือดิจิทัล (4)](#services-tools)
+
+<a name="services-access-support"></a>
+
+### ศูนย์บริการและการช่วยเหลือ · Access & Support
+
+<table width="100%">
   <tr>
     <td align="center" valign="top" colspan="2">
       <br>
@@ -75,118 +85,6 @@
     </td>
     <td align="center" valign="top" width="50%">
       <br>
-      <a href="https://reg.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL Regis</strong>
-      </a>
-      <br><br>
-      ระบบทะเบียนกลาง ลงทะเบียนเรียน และข้อมูลด้านการศึกษา
-      <br><br>
-      <a href="https://reg.rmutl.ac.th/"><strong>เข้าสู่ระบบทะเบียน &rarr;</strong></a>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://e-data.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL e-Data</strong>
-      </a>
-      <br><br>
-      ข้อมูลสถิติและข้อมูลเชิงลึกเพื่อการวางแผนและบริหารมหาวิทยาลัย
-      <br><br>
-      <a href="https://e-data.rmutl.ac.th/"><strong>เปิดระบบ e-Data &rarr;</strong></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://e-office.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/file-text.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>Lanna e-Office</strong>
-      </a>
-      <br><br>
-      รับส่งเอกสารและจัดการงานสารบรรณอิเล็กทรอนิกส์
-      <br><br>
-      <a href="https://e-office.rmutl.ac.th/"><strong>เข้าสู่ระบบ e-Office &rarr;</strong></a>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://e-asset.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/package-check.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL e-Asset</strong>
-      </a>
-      <br><br>
-      จัดการข้อมูลครุภัณฑ์ ตรวจสอบสถานะ แจ้งซ่อม และยืมคืนครุภัณฑ์
-      <br><br>
-      <a href="https://e-asset.rmutl.ac.th/"><strong>เข้าสู่ระบบ e-Asset &rarr;</strong></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://e-expense.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/receipt-text.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL e-Expense</strong>
-      </a>
-      <br><br>
-      จัดการและเบิกค่าใช้จ่ายในการเดินทางไปราชการ
-      <br><br>
-      <a href="https://e-expense.rmutl.ac.th/"><strong>เข้าสู่ระบบ e-Expense &rarr;</strong></a>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://e-research.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/microscope.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL e-Research</strong>
-      </a>
-      <br><br>
-      ฐานข้อมูลโครงการวิจัย ผลงานทางวิชาการ และบริการวิชาการ
-      <br><br>
-      <a href="https://e-research.rmutl.ac.th/"><strong>เปิดระบบ e-Research &rarr;</strong></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://e-profile.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/id-card.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL e-Profile</strong>
-      </a>
-      <br><br>
-      สร้างและเผยแพร่โปรไฟล์บุคลากร ผลงานทางวิชาการ และกิจกรรม
-      <br><br>
-      <a href="https://e-profile.rmutl.ac.th/"><strong>เปิดระบบ e-Profile &rarr;</strong></a>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://e-regis.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/calendar-check.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL e-Regis</strong>
-      </a>
-      <br><br>
-      ค้นหาและลงทะเบียนเข้าร่วมกิจกรรมของนักศึกษาและบุคลากร
-      <br><br>
-      <a href="https://e-regis.rmutl.ac.th/"><strong>เข้าดูและลงทะเบียนกิจกรรม &rarr;</strong></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br>
       <a href="https://line.me/R/ti/p/@onermutl">
         <img src="https://api.iconify.design/lucide/messages-square.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
@@ -202,173 +100,66 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top" colspan="2">
       <br>
-      <a href="https://checkin.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/clock-check.svg?color=%23b98030" width="48" height="48" alt="">
+      <a href="https://help.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/headset.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
-        <strong>RMUTL Check-in</strong>
+        <strong>RMUTL Help Desk</strong>
       </a>
       <br><br>
-      บริการลงเวลาออนไลน์และตรวจสอบข้อมูลเวลาปฏิบัติงานของบุคลากร
+      แจ้งปัญหา ติดตามการแก้ไข และเข้าถึงคู่มือการใช้งานด้านไอที
       <br><br>
-      <a href="https://checkin.rmutl.ac.th/"><strong>เข้าสู่ระบบ Check-in &rarr;</strong></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://phonebook.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/book-user.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL Phonebook</strong>
-      </a>
-      <br><br>
-      ค้นหาเบอร์โทรศัพท์ อีเมล และข้อมูลติดต่อหน่วยงานภายในมหาวิทยาลัย
-      <br><br>
-      <a href="https://phonebook.rmutl.ac.th/"><strong>ค้นหาสมุดโทรศัพท์ &rarr;</strong></a>
+      <a href="https://help.rmutl.ac.th/"><strong>แจ้งปัญหา / ติดตามผล &rarr;</strong></a>
       <br><br>
     </td>
   </tr>
+</table>
+
+[กลับไปเลือกหมวดหมู่ ↑](#digital-services)
+
+<a name="services-academic"></a>
+
+### การศึกษาและกิจกรรมนักศึกษา · Academic & Student Services
+
+<table width="100%">
   <tr>
     <td align="center" valign="top" width="50%">
       <br>
-      <a href="https://e-ip.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/file-badge.svg?color=%23b98030" width="48" height="48" alt="">
+      <a href="https://reg.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
-        <strong>RMUTL e-IP</strong>
+        <strong>RMUTL Regis</strong>
       </a>
       <br><br>
-      ฐานข้อมูลทรัพย์สินทางปัญญา สิทธิบัตร อนุสิทธิบัตร ลิขสิทธิ์ และพันธุ์พืชใหม่
+      ระบบทะเบียนกลาง ลงทะเบียนเรียน และข้อมูลด้านการศึกษา
       <br><br>
-      <a href="https://e-ip.rmutl.ac.th/"><strong>เปิดระบบ e-IP &rarr;</strong></a>
+      <a href="https://reg.rmutl.ac.th/"><strong>เข้าสู่ระบบทะเบียน &rarr;</strong></a>
       <br><br>
     </td>
     <td align="center" valign="top" width="50%">
       <br>
-      <a href="https://pts.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/target.svg?color=%23b98030" width="48" height="48" alt="">
+      <a href="https://e-regis.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/calendar-check.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
-        <strong>PTS RMUTL</strong>
+        <strong>RMUTL e-Regis</strong>
       </a>
       <br><br>
-      ติดตามผลการดำเนินงานตามยุทธศาสตร์ของมหาวิทยาลัยและ คตป.
+      ค้นหาและลงทะเบียนเข้าร่วมกิจกรรมของนักศึกษาและบุคลากร
       <br><br>
-      <a href="https://pts.rmutl.ac.th/"><strong>เข้าสู่ระบบ PTS &rarr;</strong></a>
+      <a href="https://e-regis.rmutl.ac.th/"><strong>เข้าดูและลงทะเบียนกิจกรรม &rarr;</strong></a>
       <br><br>
     </td>
   </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://e-office.rmutl.ac.th/postal">
-        <img src="https://api.iconify.design/lucide/package-search.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL e-Post</strong>
-      </a>
-      <br><br>
-      ค้นหาและติดตามสถานะการรับ–ส่งจดหมายและพัสดุไปรษณีย์
-      <br><br>
-      <a href="https://e-office.rmutl.ac.th/postal"><strong>ตรวจสอบสถานะพัสดุ &rarr;</strong></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://q-print.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/printer.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>Q-Print RMUTL</strong>
-      </a>
-      <br><br>
-      บริการงานพิมพ์อัจฉริยะและติดตามคิวงานพิมพ์สำหรับบุคลากรเฉพาะเขตพื้นที่เชียงใหม่
-      <br><br>
-      <a href="https://q-print.rmutl.ac.th/"><strong>เข้าสู่ระบบ Q-Print &rarr;</strong></a>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://link.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/link-2.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL URL Shortener</strong>
-      </a>
-      <br><br>
-      ย่อลิงก์เว็บไซต์ให้สั้น จดจำง่าย และสะดวกต่อการนำไปเผยแพร่
-      <br><br>
-      <a href="https://link.rmutl.ac.th/"><strong>เริ่มสร้างลิงก์สั้น &rarr;</strong></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://qr.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/qr-code.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL QR Code Generator</strong>
-      </a>
-      <br><br>
-      สร้างและปรับแต่ง QR Code สำหรับลิงก์ ข้อความ และข้อมูลติดต่อ
-      <br><br>
-      <a href="https://qr.rmutl.ac.th/"><strong>สร้าง QR Code &rarr;</strong></a>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://hr.rmutl.ac.th/employee">
-        <img src="https://api.iconify.design/lucide/user-round-cog.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>IDP RMUTL</strong>
-      </a>
-      <br><br>
-      จัดทำและติดตามแผนพัฒนาบุคลากรรายบุคคลผ่านระบบบริหารงานบุคคล HR RMUTL
-      <br><br>
-      <a href="https://hr.rmutl.ac.th/employee"><strong>เข้าสู่ HR เพื่อจัดการ IDP &rarr;</strong></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://iqa.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/clipboard-check.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>IQA RMUTL</strong>
-      </a>
-      <br><br>
-      ระบบสารสนเทศเพื่อการดำเนินงานและติดตามการประกันคุณภาพการศึกษา
-      <br><br>
-      <a href="https://iqa.rmutl.ac.th/"><strong>เข้าสู่ระบบ IQA &rarr;</strong></a>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://www.rmutl.ac.th/egp">
-        <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL e-GP</strong>
-      </a>
-      <br><br>
-      เชื่อมโยงประกาศจัดซื้อจัดจ้างภาครัฐและข้อมูลโครงการจัดซื้อจัดจ้างของมหาวิทยาลัย
-      <br><br>
-      <a href="https://www.rmutl.ac.th/egp"><strong>ค้นหาข้อมูลจัดซื้อจัดจ้าง &rarr;</strong></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br>
-      <a href="https://reserve.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/car-front.svg?color=%23b98030" width="48" height="48" alt="">
-        <br>
-        <strong>RMUTL e-Reserve</strong>
-      </a>
-      <br><br>
-      จองรถราชการออนไลน์และติดตามสถานะการขอใช้รถของมหาวิทยาลัย
-      <br><br>
-      <a href="https://reserve.rmutl.ac.th/"><strong>เข้าสู่ระบบจองรถราชการ &rarr;</strong></a>
-      <br><br>
-    </td>
-  </tr>
+</table>
+
+[กลับไปเลือกหมวดหมู่ ↑](#digital-services)
+
+<a name="services-human-resources"></a>
+
+### บุคลากรและเงินเดือน · Human Resources & Payroll
+
+<table width="100%">
   <tr>
     <td align="center" valign="top" width="50%">
       <br>
@@ -400,6 +191,86 @@
   <tr>
     <td align="center" valign="top" width="50%">
       <br>
+      <a href="https://e-profile.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/id-card.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Profile</strong>
+      </a>
+      <br><br>
+      สร้างและเผยแพร่โปรไฟล์บุคลากร ผลงานทางวิชาการ และกิจกรรม
+      <br><br>
+      <a href="https://e-profile.rmutl.ac.th/"><strong>เปิดระบบ e-Profile &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://checkin.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/clock-check.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Check-in</strong>
+      </a>
+      <br><br>
+      บริการลงเวลาออนไลน์และตรวจสอบข้อมูลเวลาปฏิบัติงานของบุคลากร
+      <br><br>
+      <a href="https://checkin.rmutl.ac.th/"><strong>เข้าสู่ระบบ Check-in &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <br>
+      <a href="https://hr.rmutl.ac.th/employee">
+        <img src="https://api.iconify.design/lucide/user-round-cog.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>IDP RMUTL</strong>
+      </a>
+      <br><br>
+      จัดทำและติดตามแผนพัฒนาบุคลากรรายบุคคลผ่านระบบบริหารงานบุคคล HR RMUTL
+      <br><br>
+      <a href="https://hr.rmutl.ac.th/employee"><strong>เข้าสู่ HR เพื่อจัดการ IDP &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+[กลับไปเลือกหมวดหมู่ ↑](#digital-services)
+
+<a name="services-finance"></a>
+
+### การเงินและจัดซื้อจัดจ้าง · Finance & Procurement
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-expense.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/receipt-text.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Expense</strong>
+      </a>
+      <br><br>
+      จัดการและเบิกค่าใช้จ่ายในการเดินทางไปราชการ
+      <br><br>
+      <a href="https://e-expense.rmutl.ac.th/"><strong>เข้าสู่ระบบ e-Expense &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://www.rmutl.ac.th/egp">
+        <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-GP</strong>
+      </a>
+      <br><br>
+      เชื่อมโยงประกาศจัดซื้อจัดจ้างภาครัฐและข้อมูลโครงการจัดซื้อจัดจ้างของมหาวิทยาลัย
+      <br><br>
+      <a href="https://www.rmutl.ac.th/egp"><strong>ค้นหาข้อมูลจัดซื้อจัดจ้าง &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <br>
       <a href="https://pfd.rmutl.ac.th/">
         <img src="https://api.iconify.design/lucide/wallet-cards.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
@@ -411,21 +282,220 @@
       <a href="https://pfd.rmutl.ac.th/"><strong>ติดตามข้อมูลจากกองคลัง &rarr;</strong></a>
       <br><br>
     </td>
+  </tr>
+</table>
+
+[กลับไปเลือกหมวดหมู่ ↑](#digital-services)
+
+<a name="services-administration"></a>
+
+### งานสำนักงานและทรัพยากร · Administration & Operations
+
+<table width="100%">
+  <tr>
     <td align="center" valign="top" width="50%">
       <br>
-      <a href="https://help.rmutl.ac.th/">
-        <img src="https://api.iconify.design/lucide/headset.svg?color=%23b98030" width="48" height="48" alt="">
+      <a href="https://e-office.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/file-text.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
-        <strong>RMUTL Help Desk</strong>
+        <strong>Lanna e-Office</strong>
       </a>
       <br><br>
-      แจ้งปัญหา ติดตามการแก้ไข และเข้าถึงคู่มือการใช้งานด้านไอที
+      รับส่งเอกสารและจัดการงานสารบรรณอิเล็กทรอนิกส์
       <br><br>
-      <a href="https://help.rmutl.ac.th/"><strong>แจ้งปัญหา / ติดตามผล &rarr;</strong></a>
+      <a href="https://e-office.rmutl.ac.th/"><strong>เข้าสู่ระบบ e-Office &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-office.rmutl.ac.th/postal">
+        <img src="https://api.iconify.design/lucide/package-search.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Post</strong>
+      </a>
+      <br><br>
+      ค้นหาและติดตามสถานะการรับ–ส่งจดหมายและพัสดุไปรษณีย์
+      <br><br>
+      <a href="https://e-office.rmutl.ac.th/postal"><strong>ตรวจสอบสถานะพัสดุ &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-asset.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/package-check.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Asset</strong>
+      </a>
+      <br><br>
+      จัดการข้อมูลครุภัณฑ์ ตรวจสอบสถานะ แจ้งซ่อม และยืมคืนครุภัณฑ์
+      <br><br>
+      <a href="https://e-asset.rmutl.ac.th/"><strong>เข้าสู่ระบบ e-Asset &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://reserve.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/car-front.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Reserve</strong>
+      </a>
+      <br><br>
+      จองรถราชการออนไลน์และติดตามสถานะการขอใช้รถของมหาวิทยาลัย
+      <br><br>
+      <a href="https://reserve.rmutl.ac.th/"><strong>เข้าสู่ระบบจองรถราชการ &rarr;</strong></a>
       <br><br>
     </td>
   </tr>
 </table>
+
+[กลับไปเลือกหมวดหมู่ ↑](#digital-services)
+
+<a name="services-data-research"></a>
+
+### ข้อมูล วิจัย และประกันคุณภาพ · Data, Research & Quality
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-data.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Data</strong>
+      </a>
+      <br><br>
+      ข้อมูลสถิติและข้อมูลเชิงลึกเพื่อการวางแผนและบริหารมหาวิทยาลัย
+      <br><br>
+      <a href="https://e-data.rmutl.ac.th/"><strong>เปิดระบบ e-Data &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://pts.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/target.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>PTS RMUTL</strong>
+      </a>
+      <br><br>
+      ติดตามผลการดำเนินงานตามยุทธศาสตร์ของมหาวิทยาลัยและ คตป.
+      <br><br>
+      <a href="https://pts.rmutl.ac.th/"><strong>เข้าสู่ระบบ PTS &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-research.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/microscope.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Research</strong>
+      </a>
+      <br><br>
+      ฐานข้อมูลโครงการวิจัย ผลงานทางวิชาการ และบริการวิชาการ
+      <br><br>
+      <a href="https://e-research.rmutl.ac.th/"><strong>เปิดระบบ e-Research &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-ip.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/file-badge.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-IP</strong>
+      </a>
+      <br><br>
+      ฐานข้อมูลทรัพย์สินทางปัญญา สิทธิบัตร อนุสิทธิบัตร ลิขสิทธิ์ และพันธุ์พืชใหม่
+      <br><br>
+      <a href="https://e-ip.rmutl.ac.th/"><strong>เปิดระบบ e-IP &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <br>
+      <a href="https://iqa.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/clipboard-check.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>IQA RMUTL</strong>
+      </a>
+      <br><br>
+      ระบบสารสนเทศเพื่อการดำเนินงานและติดตามการประกันคุณภาพการศึกษา
+      <br><br>
+      <a href="https://iqa.rmutl.ac.th/"><strong>เข้าสู่ระบบ IQA &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+[กลับไปเลือกหมวดหมู่ ↑](#digital-services)
+
+<a name="services-tools"></a>
+
+### เครื่องมือดิจิทัล · Digital Tools
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://link.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/link-2.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL URL Shortener</strong>
+      </a>
+      <br><br>
+      ย่อลิงก์เว็บไซต์ให้สั้น จดจำง่าย และสะดวกต่อการนำไปเผยแพร่
+      <br><br>
+      <a href="https://link.rmutl.ac.th/"><strong>เริ่มสร้างลิงก์สั้น &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://qr.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/qr-code.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL QR Code Generator</strong>
+      </a>
+      <br><br>
+      สร้างและปรับแต่ง QR Code สำหรับลิงก์ ข้อความ และข้อมูลติดต่อ
+      <br><br>
+      <a href="https://qr.rmutl.ac.th/"><strong>สร้าง QR Code &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://phonebook.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/book-user.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Phonebook</strong>
+      </a>
+      <br><br>
+      ค้นหาเบอร์โทรศัพท์ อีเมล และข้อมูลติดต่อหน่วยงานภายในมหาวิทยาลัย
+      <br><br>
+      <a href="https://phonebook.rmutl.ac.th/"><strong>ค้นหาสมุดโทรศัพท์ &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://q-print.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/printer.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>Q-Print RMUTL</strong>
+      </a>
+      <br><br>
+      บริการงานพิมพ์อัจฉริยะและติดตามคิวงานพิมพ์สำหรับบุคลากรเฉพาะเขตพื้นที่เชียงใหม่
+      <br><br>
+      <a href="https://q-print.rmutl.ac.th/"><strong>เข้าสู่ระบบ Q-Print &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+[กลับไปเลือกหมวดหมู่ ↑](#digital-services)
 
 <sub>Service icons by <a href="https://lucide.dev/icons/">Lucide</a> via Iconify.</sub>
 
