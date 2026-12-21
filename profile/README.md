@@ -45,9 +45,9 @@
 
 เลือกหมวดหมู่บริการดิจิทัลของ มทร.ล้านนา เพื่อเข้าใช้งานระบบที่ต้องการ
 
-**27 รายการ · 7 หมวดหมู่**
+**32 รายการ · 7 หมวดหมู่**
 
-[ศูนย์บริการและการช่วยเหลือ (4)](#services-access-support) · [การศึกษาและกิจกรรมนักศึกษา (2)](#services-academic) · [บุคลากรและเงินเดือน (5)](#services-human-resources) · [การเงินและจัดซื้อจัดจ้าง (3)](#services-finance) · [งานสำนักงานและทรัพยากร (4)](#services-administration) · [ข้อมูล วิจัย และประกันคุณภาพ (5)](#services-data-research) · [เครื่องมือดิจิทัล (4)](#services-tools)
+[ศูนย์บริการและการช่วยเหลือ (4)](#services-access-support) · [การศึกษาและกิจกรรมนักศึกษา (6)](#services-academic) · [บุคลากรและเงินเดือน (5)](#services-human-resources) · [การเงินและจัดซื้อจัดจ้าง (3)](#services-finance) · [งานสำนักงานและทรัพยากร (5)](#services-administration) · [ข้อมูล วิจัย และประกันคุณภาพ (5)](#services-data-research) · [เครื่องมือดิจิทัล (4)](#services-tools)
 
 <a name="services-access-support"></a>
 
@@ -148,6 +148,62 @@
       ค้นหาและลงทะเบียนเข้าร่วมกิจกรรมของนักศึกษาและบุคลากร
       <br><br>
       <a href="https://e-regis.rmutl.ac.th/"><strong>เข้าดูและลงทะเบียนกิจกรรม &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://sis.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/smartphone.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>SIS RMUTL</strong>
+      </a>
+      <br><br>
+      แอปพลิเคชันบริการข้อมูลนักศึกษา ตารางเรียน ผลการเรียน และข้อมูลการศึกษา
+      <br><br>
+      <a href="https://sis.rmutl.ac.th/"><strong>ดูข้อมูลและดาวน์โหลดแอป SIS &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://ejobs.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>e-Jobs RMUTL</strong>
+      </a>
+      <br><br>
+      ระบบสำรวจและติดตามภาวะการมีงานทำของบัณฑิตหลังสำเร็จการศึกษา
+      <br><br>
+      <a href="https://ejobs.rmutl.ac.th/"><strong>เปิดระบบ e-Jobs &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://moodle.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/book-open.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Moodle</strong>
+      </a>
+      <br><br>
+      ระบบจัดการการเรียนรู้ LMS สำหรับรายวิชา บทเรียน กิจกรรม และการประเมินผลออนไลน์
+      <br><br>
+      <a href="https://moodle.rmutl.ac.th/"><strong>เข้าสู่ระบบ Moodle &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://education.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/monitor-play.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Education</strong>
+      </a>
+      <br><br>
+      แพลตฟอร์ม e-Learning สำหรับการจัดการเรียนการสอนและสื่อการเรียนรู้ออนไลน์
+      <br><br>
+      <a href="https://education.rmutl.ac.th/"><strong>เข้าสู่ระบบ RMUTL Education &rarr;</strong></a>
       <br><br>
     </td>
   </tr>
@@ -348,6 +404,21 @@
       <br><br>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <br>
+      <a href="https://booking.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/door-open.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>Booking RMUTL</strong>
+      </a>
+      <br><br>
+      ค้นหา จองห้องเรียน ห้องประชุม และห้องสำหรับกิจกรรมต่าง ๆ ของมหาวิทยาลัย
+      <br><br>
+      <a href="https://booking.rmutl.ac.th/"><strong>เข้าสู่ระบบจองห้อง &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
 </table>
 
 [กลับไปเลือกหมวดหมู่ ↑](#digital-services)
@@ -503,9 +574,9 @@
 
 | กลุ่มระบบ | ตัวอย่าง |
 | --- | --- |
-| Academic & Learning | ระบบทะเบียนกลาง (Regis), SIS RMUTL, e-Regis, Moodle, ระบบภาระงานสอน |
+| Academic & Learning | ระบบทะเบียนกลาง (Regis), SIS RMUTL, e-Regis, Moodle, RMUTL Education, e-Jobs, ระบบภาระงานสอน |
 | Human Resources | HR, Payroll, e-Profile, RMUTL Check-in, IDP |
-| Administration & Finance | Lanna e-Office, e-Asset, e-Expense, e-GP, e-Reserve, e-Finance (แผนพัฒนา), e-Post |
+| Administration & Finance | Lanna e-Office, e-Asset, e-Expense, e-GP, e-Reserve, Booking RMUTL, e-Finance (แผนพัฒนา), e-Post |
 | Research & Strategy | e-Research, e-IP, PTS RMUTL, IQA |
 | Web & Digital Tools | Web CMS, RMUTL Phonebook, URL Shortener, QR Code Generator, Q-Print |
 
