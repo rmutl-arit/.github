@@ -62,19 +62,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-service.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/layout-grid.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Service</strong></a><br>
       ศูนย์รวมบริการดิจิทัลของมหาวิทยาลัย<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://e-service.rmutl.ac.th/"><strong>ดูบริการทั้งหมด &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://account.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Account</strong></a><br>
       จัดการบัญชีและยืนยันตัวตน RMUTL<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://account.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://line.me/R/ti/p/@onermutl"><img src="https://api.iconify.design/lucide/messages-square.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>ONE RMUTL LINE OA</strong></a><br>
       รับแจ้งเตือนจากระบบมหาวิทยาลัยผ่าน LINE<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://line.me/R/ti/p/@onermutl"><strong>เพิ่มเพื่อน LINE &rarr;</strong></a> &middot; <a href="https://help.rmutl.ac.th/knowledgebase.php?article=15">คู่มือเชื่อมต่อ</a>
     </td>
   </tr>
@@ -82,13 +82,13 @@
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://help.rmutl.ac.th/index.php?a=add"><img src="https://api.iconify.design/lucide/headset.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Help Desk</strong></a><br>
       แจ้งปัญหาและติดตามงานด้านไอที<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://help.rmutl.ac.th/index.php?a=add"><strong>แจ้งปัญหา &rarr;</strong></a> &middot; <a href="https://help.rmutl.ac.th/">ติดตามผล / คู่มือ</a>
     </td>
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://noc.chiangrai.rmutl.ac.th/help/index.php?a=add"><img src="https://api.iconify.design/lucide/life-buoy.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>แจ้งปัญหาการใช้งาน เชียงราย</strong></a><br>
       แจ้งปัญหาไอทีเขตพื้นที่เชียงราย<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://noc.chiangrai.rmutl.ac.th/help/index.php?a=add"><strong>แจ้งปัญหา &rarr;</strong></a>
     </td>
   </tr>
@@ -105,19 +105,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://regis.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Regis</strong></a><br>
       ลงทะเบียนเรียน ตารางเรียน และผลการศึกษา<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://regis.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-regis.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/calendar-check.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Regis</strong></a><br>
       ลงทะเบียนและติดตามประวัติกิจกรรม<br>
-      <sub>🎓 นักศึกษา</sub><br>
+      <span>🎓 นักศึกษา</span><br>
       <a href="https://e-regis.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://sis.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/smartphone.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>SIS RMUTL</strong></a><br>
       แอปข้อมูลทะเบียนและการเรียนของนักศึกษา<br>
-      <sub>🎓 นักศึกษา</sub><br>
+      <span>🎓 นักศึกษา</span><br>
       <a href="https://sis.rmutl.ac.th/"><strong>ดาวน์โหลดแอป &rarr;</strong></a>
     </td>
   </tr>
@@ -125,19 +125,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://ejobs.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>e-Jobs RMUTL</strong></a><br>
       สำรวจภาวะการมีงานทำของบัณฑิต<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://ejobs.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://moodle.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/book-open.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Moodle</strong></a><br>
       จัดการรายวิชา บทเรียน และการประเมินผล<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://moodle.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://education.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/monitor-play.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Education</strong></a><br>
       เรียนและสอนออนไลน์ผ่าน e-Learning<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://education.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
   </tr>
@@ -145,13 +145,13 @@
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://roc.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/circle-play.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL OPEN COURSE (ROC)</strong></a><br>
       คอร์สออนไลน์แบบเปิดเพื่อพัฒนาทักษะ<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://roc.rmutl.ac.th/"><strong>ดูคอร์สเรียน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://lms.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/presentation.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>LMS RMUTL</strong></a><br>
       รายวิชา เอกสาร และสื่อการเรียนรู้ออนไลน์<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://lms.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
   </tr>
@@ -159,13 +159,13 @@
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://admission.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/user-round-plus.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Admission</strong></a><br>
       สมัครเข้าศึกษาต่อ มทร.ล้านนา<br>
-      <sub>🌐 บุคคลทั่วไป</sub><br>
+      <span>🌐 บุคคลทั่วไป</span><br>
       <a href="https://admission.rmutl.ac.th/"><strong>สมัครเรียน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://autolib.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/library-big.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>ห้องสมุดอัตโนมัติ (Auto Lib)</strong></a><br>
       สืบค้นหนังสือและทรัพยากรห้องสมุด<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://autolib.rmutl.ac.th/"><strong>สืบค้น &rarr;</strong></a>
     </td>
   </tr>
@@ -182,19 +182,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://hr.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/users-round.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>HR RMUTL</strong></a><br>
       ข้อมูลบุคลากร ประวัติการทำงาน และการลา<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://hr.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://payroll.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/banknote.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>Payroll RMUTL</strong></a><br>
       จัดการเงินเดือนและภาษีหัก ณ ที่จ่าย<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://payroll.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-profile.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/id-card.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Profile</strong></a><br>
       เผยแพร่โปรไฟล์และผลงานบุคลากร<br>
-      <sub>👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://e-profile.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
   </tr>
@@ -202,13 +202,13 @@
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://checkin.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/clock-check.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Check-in</strong></a><br>
       ลงเวลาและตรวจสอบเวลาปฏิบัติงาน<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://checkin.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://hr.rmutl.ac.th/employee"><img src="https://api.iconify.design/lucide/user-round-cog.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>IDP RMUTL</strong></a><br>
       จัดทำและติดตามแผนพัฒนารายบุคคลใน HR<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://hr.rmutl.ac.th/employee"><strong>เข้าสู่ HR &rarr;</strong></a>
     </td>
   </tr>
@@ -225,19 +225,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-expense.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/receipt-text.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Expense</strong></a><br>
       เบิกค่าใช้จ่ายเดินทางไปราชการ<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://e-expense.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://www.rmutl.ac.th/egp"><img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-GP</strong></a><br>
       ข้อมูลประกาศและโครงการจัดซื้อจัดจ้าง<br>
-      <sub>👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://www.rmutl.ac.th/egp"><strong>ดูประกาศ &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://pfd.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/wallet-cards.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Finance (แผนพัฒนา)</strong></a><br>
       แผนศูนย์กลาง e-Invoice, e-Payment, e-Receipt, e-Tax<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://pfd.rmutl.ac.th/"><strong>ข้อมูลกองคลัง &rarr;</strong></a>
     </td>
   </tr>
@@ -254,19 +254,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-office.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/file-text.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>Lanna e-Office</strong></a><br>
       รับส่งเอกสารและจัดการงานสารบรรณ<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://e-office.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-office.rmutl.ac.th/postal"><img src="https://api.iconify.design/lucide/package-search.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Post</strong></a><br>
       ค้นหาและติดตามจดหมายและพัสดุ<br>
-      <sub>👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://e-office.rmutl.ac.th/postal"><strong>ติดตามพัสดุ &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-asset.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/package-check.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Asset</strong></a><br>
       จัดการ ตรวจสอบ แจ้งซ่อม และยืมคืนครุภัณฑ์<br>
-      <sub>👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://e-asset.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
   </tr>
@@ -274,19 +274,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://reserve.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/car-front.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Reserve</strong></a><br>
       จองรถราชการและติดตามสถานะ<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://reserve.rmutl.ac.th/"><strong>จองรถราชการ &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://booking.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/door-open.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>Booking RMUTL</strong></a><br>
       ค้นหาและจองห้องเรียนหรือห้องประชุม<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://booking.rmutl.ac.th/"><strong>จองห้อง &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://service.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/wrench.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>แจ้งซ่อม (อาคารสถานที่)</strong></a><br>
       แจ้งซ่อมและติดตามงานอาคารสถานที่<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://service.rmutl.ac.th/"><strong>แจ้งซ่อม &rarr;</strong></a>
     </td>
   </tr>
@@ -303,19 +303,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-data.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Data</strong></a><br>
       สถิติและข้อมูลเชิงลึกเพื่อการตัดสินใจ<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://e-data.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://pts.rmutl.ac.th/login"><img src="https://api.iconify.design/lucide/target.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>PTS RMUTL</strong></a><br>
       ติดตามผลดำเนินงานตามยุทธศาสตร์และ คตป.<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://pts.rmutl.ac.th/login"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-research.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/microscope.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-Research</strong></a><br>
       ฐานข้อมูลงานวิจัยและบริการวิชาการ<br>
-      <sub>👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://e-research.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
   </tr>
@@ -323,19 +323,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-ip.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/file-badge.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL e-IP</strong></a><br>
       สืบค้นสิทธิบัตร ลิขสิทธิ์ และทรัพย์สินทางปัญญา<br>
-      <sub>👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://e-ip.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://iqa.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/clipboard-check.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>IQA RMUTL</strong></a><br>
       จัดการข้อมูลการประกันคุณภาพการศึกษา<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://iqa.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://bpm.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/workflow.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>BPM RMUTL</strong></a><br>
       บริหารโครงการ งบประมาณ และแผนปฏิบัติราชการ<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://bpm.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
   </tr>
@@ -352,19 +352,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://link.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/link-2.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL URL Shortener</strong></a><br>
       ย่อลิงก์เพื่อแชร์และเผยแพร่<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://link.rmutl.ac.th/"><strong>ย่อลิงก์ &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://qr.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/qr-code.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL QR Code Generator</strong></a><br>
       สร้างและปรับแต่ง QR Code<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://qr.rmutl.ac.th/"><strong>สร้าง QR Code &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://e-service.rmutl.ac.th/phonebook"><img src="https://api.iconify.design/lucide/book-user.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Phonebook</strong></a><br>
       ค้นหาเบอร์โทรและข้อมูลติดต่อภายใน<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://e-service.rmutl.ac.th/phonebook"><strong>ค้นหา &rarr;</strong></a>
     </td>
   </tr>
@@ -372,19 +372,19 @@
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://q-print.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/printer.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>Q-Print RMUTL</strong></a><br>
       จัดการคิวงานพิมพ์ (เฉพาะเชียงใหม่)<br>
-      <sub>👥 บุคลากร</sub><br>
+      <span>👥 บุคลากร</span><br>
       <a href="https://q-print.rmutl.ac.th/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://m365.cloud.microsoft/apps/"><img src="https://api.iconify.design/lucide/panels-top-left.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>Microsoft 365</strong></a><br>
       Word, Excel, PowerPoint, Teams และ OneDrive<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://m365.cloud.microsoft/apps/"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="33%" colspan="2">
       <a href="https://outlook.cloud.microsoft/mail/"><img src="https://api.iconify.design/lucide/mail.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Mail Outlook</strong></a><br>
       อีเมลสำหรับผู้มีบัญชี RMUTL<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร · 🌐 บุคคลทั่วไป</span><br>
       <a href="https://outlook.cloud.microsoft/mail/"><strong>เปิดอีเมล &rarr;</strong></a>
     </td>
   </tr>
@@ -392,13 +392,13 @@
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://m365.cloud.microsoft/chat"><img src="https://api.iconify.design/lucide/sparkles.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>Copilot 365</strong></a><br>
       AI ช่วยสรุปข้อมูล ร่างเอกสาร และค้นคว้า<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://m365.cloud.microsoft/chat"><strong>เข้าใช้งาน &rarr;</strong></a>
     </td>
     <td align="center" valign="top" width="50%" colspan="3">
       <a href="https://download.rmutl.ac.th/"><img src="https://api.iconify.design/lucide/download.svg?color=%23b98030" width="34" height="34" alt=""><br><strong>RMUTL Software Download</strong></a><br>
       ดาวน์โหลดซอฟต์แวร์ลิขสิทธิ์มหาวิทยาลัย<br>
-      <sub>🎓 นักศึกษา · 👥 บุคลากร</sub><br>
+      <span>🎓 นักศึกษา · 👥 บุคลากร</span><br>
       <a href="https://download.rmutl.ac.th/"><strong>ดาวน์โหลด &rarr;</strong></a>
     </td>
   </tr>
