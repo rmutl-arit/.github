@@ -202,7 +202,76 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" colspan="2">
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://checkin.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/clock-check.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Check-in</strong>
+      </a>
+      <br><br>
+      บริการลงเวลาออนไลน์และตรวจสอบข้อมูลเวลาปฏิบัติงานของบุคลากร
+      <br><br>
+      <a href="https://checkin.rmutl.ac.th/"><strong>เข้าสู่ระบบ Check-in &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://phonebook.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/book-user.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Phonebook</strong>
+      </a>
+      <br><br>
+      ค้นหาเบอร์โทรศัพท์ อีเมล และข้อมูลติดต่อหน่วยงานภายในมหาวิทยาลัย
+      <br><br>
+      <a href="https://phonebook.rmutl.ac.th/"><strong>ค้นหาสมุดโทรศัพท์ &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-ip.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/file-badge.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-IP</strong>
+      </a>
+      <br><br>
+      ฐานข้อมูลทรัพย์สินทางปัญญา สิทธิบัตร อนุสิทธิบัตร ลิขสิทธิ์ และพันธุ์พืชใหม่
+      <br><br>
+      <a href="https://e-ip.rmutl.ac.th/"><strong>เปิดระบบ e-IP &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://pts.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/target.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>PTS RMUTL</strong>
+      </a>
+      <br><br>
+      ติดตามผลการดำเนินงานตามยุทธศาสตร์ของมหาวิทยาลัยและ คตป.
+      <br><br>
+      <a href="https://pts.rmutl.ac.th/"><strong>เข้าสู่ระบบ PTS &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-office.rmutl.ac.th/postal">
+        <img src="https://api.iconify.design/lucide/package-search.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Post</strong>
+      </a>
+      <br><br>
+      ค้นหาและติดตามสถานะการรับ–ส่งจดหมายและพัสดุไปรษณีย์
+      <br><br>
+      <a href="https://e-office.rmutl.ac.th/postal"><strong>ตรวจสอบสถานะพัสดุ &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
       <br>
       <a href="https://help.rmutl.ac.th/">
         <img src="https://api.iconify.design/lucide/headset.svg?color=%23b98030" width="48" height="48" alt="">
