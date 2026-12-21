@@ -118,6 +118,75 @@
   <tr>
     <td align="center" valign="top" width="50%">
       <br>
+      <a href="https://e-asset.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/package-check.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Asset</strong>
+      </a>
+      <br><br>
+      จัดการข้อมูลครุภัณฑ์ ตรวจสอบสถานะ แจ้งซ่อม และยืมคืนครุภัณฑ์
+      <br><br>
+      <a href="https://e-asset.rmutl.ac.th/"><strong>เข้าสู่ระบบ e-Asset &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-expense.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/receipt-text.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Expense</strong>
+      </a>
+      <br><br>
+      จัดการและเบิกค่าใช้จ่ายในการเดินทางไปราชการ
+      <br><br>
+      <a href="https://e-expense.rmutl.ac.th/"><strong>เข้าสู่ระบบ e-Expense &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-research.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/microscope.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Research</strong>
+      </a>
+      <br><br>
+      ฐานข้อมูลโครงการวิจัย ผลงานทางวิชาการ และบริการวิชาการ
+      <br><br>
+      <a href="https://e-research.rmutl.ac.th/"><strong>เปิดระบบ e-Research &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-profile.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/id-card.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Profile</strong>
+      </a>
+      <br><br>
+      สร้างและเผยแพร่โปรไฟล์บุคลากร ผลงานทางวิชาการ และกิจกรรม
+      <br><br>
+      <a href="https://e-profile.rmutl.ac.th/"><strong>เปิดระบบ e-Profile &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-regis.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/calendar-check.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Regis</strong>
+      </a>
+      <br><br>
+      ค้นหาและลงทะเบียนเข้าร่วมกิจกรรมของนักศึกษาและบุคลากร
+      <br><br>
+      <a href="https://e-regis.rmutl.ac.th/"><strong>เข้าดูและลงทะเบียนกิจกรรม &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
       <a href="https://line.me/R/ti/p/@onermutl">
         <img src="https://api.iconify.design/lucide/messages-square.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
@@ -131,7 +200,9 @@
       <a href="https://help.rmutl.ac.th/knowledgebase.php?article=15">คู่มือเชื่อมต่อ</a>
       <br><br>
     </td>
-    <td align="center" valign="top" width="50%">
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
       <br>
       <a href="https://help.rmutl.ac.th/">
         <img src="https://api.iconify.design/lucide/headset.svg?color=%23b98030" width="48" height="48" alt="">
