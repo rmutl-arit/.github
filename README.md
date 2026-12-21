@@ -1,67 +1,30 @@
-```markdown
-<h1 align="center">👋 Hi, we are RMUTL ARIT</h1>
-<h3 align="center">งานพัฒนาระบบสารสนเทศ | Information System Development Division</h3>
+# RMUTL ARIT — ONE RMUTL Platform
 
----
+**Software Development Team · Digital Systems & Services**
 
-### 🏢 About Us
-
-<p align="left">
 งานพัฒนาระบบสารสนเทศ สำนักวิทยบริการและเทคโนโลยีสารสนเทศ มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา
-<br><br>
-มุ่งพัฒนาและให้บริการระบบเทคโนโลยีสารสนเทศ เพื่อสนับสนุนภารกิจหลัก
-สู่มหาวิทยาลัยดิจิทัล (Digital University) อย่างมีคุณภาพ
-</p>
 
----
+GitHub Organization [rmutl-arit](https://github.com/rmutl-arit) เป็นพื้นที่กลางสำหรับการพัฒนาและบริหารจัดการซอฟต์แวร์ ระบบสารสนเทศ API และบริการดิจิทัลของมหาวิทยาลัย ภายใต้แนวทาง **ONE RMUTL Platform** ที่มุ่งเชื่อมโยงระบบ ข้อมูล และบริการเพื่อขับเคลื่อนสู่ Digital University
 
-### 🛠️ Skills: Software Development and Services
+## Organization Profile
 
-<p align="left">
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-  </a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  </a>
-    <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-</p>
+อ่านภาพรวม ONE RMUTL Platform บริการดิจิทัล และข้อมูลทีมพัฒนาได้ที่ [Organization Profile README](profile/README.md)
 
----
+ไฟล์ `profile/README.md` ใช้แสดงบนหน้า Overview ของ [GitHub Organization](https://github.com/rmutl-arit)
 
-### 📬 Connect with us
+## Digital Services & Team
 
-<p align="left">
-  <a href="https://github.com/rmutl-arit" target="blank">
-    <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="rmutl-arit" height="30" width="40" />
-  </a>
-</p>
+| บริการและช่องทาง | เว็บไซต์ |
+| --- | --- |
+| Dev Team Profile | [dev.rmutl.ac.th](https://dev.rmutl.ac.th/) |
+| RMUTL e-Service | [e-service.rmutl.ac.th](https://e-service.rmutl.ac.th/) |
+| RMUTL Account | [account.rmutl.ac.th](https://account.rmutl.ac.th/) |
+| RMUTL e-Data | [e-data.rmutl.ac.th](https://e-data.rmutl.ac.th/) |
+| RMUTL Help Desk | [help.rmutl.ac.th](https://help.rmutl.ac.th/) |
+| ARIT RMUTL | [arit.rmutl.ac.th](https://arit.rmutl.ac.th/) |
 
----
+## Development Standards
 
-### 📊 GitHub Stats
+[Software Development Standards](SOFTWARE_DEVELOPMENT_STANDARDS.md) — แนวทางการพัฒนาซอฟต์แวร์ การประกันคุณภาพ ความปลอดภัย และการส่งมอบระบบสำหรับโครงการใน Organization
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rmutl-arit&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" alt="RMUTL ARIT's GitHub stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmutl-arit&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
-</p>
-```
+© Rajamangala University of Technology Lanna
