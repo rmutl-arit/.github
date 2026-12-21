@@ -41,17 +41,113 @@
 
 ## Digital Services
 
-ตัวอย่างระบบสารสนเทศและบริการดิจิทัลของ มทร.ล้านนา
+เลือกบริการดิจิทัลของ มทร.ล้านนา เพื่อเข้าใช้งานระบบที่ต้องการ
 
-| บริการ | รายละเอียด |
-| --- | --- |
-| [**RMUTL e-Service**](https://e-service.rmutl.ac.th/) | ศูนย์รวมบริการดิจิทัลสำหรับนักศึกษา บุคลากร และผู้ใช้งานทั่วไป |
-| [**RMUTL Account**](https://account.rmutl.ac.th/) | จัดการบัญชีผู้ใช้งาน ระบบยืนยันตัวตน และการเข้าถึงบริการสารสนเทศ |
-| [**RMUTL e-Data**](https://e-data.rmutl.ac.th/) | ข้อมูลสถิติและข้อมูลเชิงลึกเพื่อการวางแผนและบริหารมหาวิทยาลัย |
-| [**Lanna e-Office**](https://e-office.rmutl.ac.th/) | งานสารบรรณ รับส่งเอกสาร และการดำเนินงานสำนักงานอิเล็กทรอนิกส์ |
-| [**RMUTL Regis**](https://regis.rmutl.ac.th/) | ข้อมูลและช่องทางเข้าใช้งานระบบทะเบียนกลาง |
-| [**ONE RMUTL LINE OA**](https://help.rmutl.ac.th/knowledgebase.php?article=15) | คู่มือเชื่อมต่อบริการรับแจ้งเตือนผ่าน LINE |
-| [**RMUTL Help Desk**](https://help.rmutl.ac.th/) | แจ้งปัญหา ติดตามการแก้ไข และเข้าถึงคู่มือการใช้งานด้านไอที |
+<table>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <br>
+      <a href="https://e-service.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/layout-grid.svg?color=%23b98030" width="64" height="64" alt="">
+        <br>
+        <strong>RMUTL e-Service</strong>
+      </a>
+      <br><br>
+      ศูนย์รวมบริการดิจิทัลสำหรับนักศึกษา บุคลากร และผู้ใช้งานทั่วไป
+      <br><br>
+      <a href="https://e-service.rmutl.ac.th/"><strong>เข้าสู่ศูนย์รวมบริการ &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://account.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Account</strong>
+      </a>
+      <br><br>
+      จัดการบัญชีผู้ใช้งาน ยืนยันตัวตน และเข้าถึงบริการสารสนเทศ
+      <br><br>
+      <a href="https://account.rmutl.ac.th/"><strong>จัดการบัญชีผู้ใช้งาน &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://reg.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Regis</strong>
+      </a>
+      <br><br>
+      ระบบทะเบียนกลาง ลงทะเบียนเรียน และข้อมูลด้านการศึกษา
+      <br><br>
+      <a href="https://reg.rmutl.ac.th/"><strong>เข้าสู่ระบบทะเบียน &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-data.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Data</strong>
+      </a>
+      <br><br>
+      ข้อมูลสถิติและข้อมูลเชิงลึกเพื่อการวางแผนและบริหารมหาวิทยาลัย
+      <br><br>
+      <a href="https://e-data.rmutl.ac.th/"><strong>เปิดระบบ e-Data &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://e-office.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/file-text.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>Lanna e-Office</strong>
+      </a>
+      <br><br>
+      รับส่งเอกสารและจัดการงานสารบรรณอิเล็กทรอนิกส์
+      <br><br>
+      <a href="https://e-office.rmutl.ac.th/"><strong>เข้าสู่ระบบ e-Office &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://line.me/R/ti/p/@onermutl">
+        <img src="https://api.iconify.design/lucide/messages-square.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>ONE RMUTL LINE OA</strong>
+      </a>
+      <br><br>
+      รับข่าวสารและการแจ้งเตือนจากระบบสารสนเทศผ่าน LINE
+      <br><br>
+      <a href="https://line.me/R/ti/p/@onermutl"><strong>เพิ่มเพื่อน LINE &rarr;</strong></a>
+      &middot;
+      <a href="https://help.rmutl.ac.th/knowledgebase.php?article=15">คู่มือเชื่อมต่อ</a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://help.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/headset.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL Help Desk</strong>
+      </a>
+      <br><br>
+      แจ้งปัญหา ติดตามการแก้ไข และเข้าถึงคู่มือการใช้งานด้านไอที
+      <br><br>
+      <a href="https://help.rmutl.ac.th/"><strong>แจ้งปัญหา / ติดตามผล &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+<sub>Service icons by <a href="https://lucide.dev/icons/">Lucide</a> via Iconify.</sub>
 
 ### Systems & Solutions
 
