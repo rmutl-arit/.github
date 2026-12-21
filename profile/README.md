@@ -342,7 +342,76 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" colspan="2">
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://www.rmutl.ac.th/egp">
+        <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-GP</strong>
+      </a>
+      <br><br>
+      เชื่อมโยงประกาศจัดซื้อจัดจ้างภาครัฐและข้อมูลโครงการจัดซื้อจัดจ้างของมหาวิทยาลัย
+      <br><br>
+      <a href="https://www.rmutl.ac.th/egp"><strong>ค้นหาข้อมูลจัดซื้อจัดจ้าง &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://reserve.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/car-front.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Reserve</strong>
+      </a>
+      <br><br>
+      จองรถราชการออนไลน์และติดตามสถานะการขอใช้รถของมหาวิทยาลัย
+      <br><br>
+      <a href="https://reserve.rmutl.ac.th/"><strong>เข้าสู่ระบบจองรถราชการ &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://hr.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/users-round.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>HR RMUTL</strong>
+      </a>
+      <br><br>
+      ระบบบริหารงานทรัพยากรบุคคล ประวัติการทำงาน การลา และข้อมูลบุคลากร
+      <br><br>
+      <a href="https://hr.rmutl.ac.th/"><strong>เข้าสู่ระบบ HR &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://payroll.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/banknote.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>Payroll RMUTL</strong>
+      </a>
+      <br><br>
+      ระบบจัดการเงินเดือน ค่าตอบแทน และข้อมูลภาษีหัก ณ ที่จ่าย
+      <br><br>
+      <a href="https://payroll.rmutl.ac.th/"><strong>เข้าสู่ระบบ Payroll &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://pfd.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/wallet-cards.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL e-Finance (แผนพัฒนา)</strong>
+      </a>
+      <br><br>
+      แผนพัฒนาศูนย์กลางบริการการเงินดิจิทัลของกองคลัง ครอบคลุม e-Invoice, e-Payment, e-Receipt และ e-Tax
+      <br><br>
+      <a href="https://pfd.rmutl.ac.th/"><strong>ติดตามข้อมูลจากกองคลัง &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
       <br>
       <a href="https://help.rmutl.ac.th/">
         <img src="https://api.iconify.design/lucide/headset.svg?color=%23b98030" width="48" height="48" alt="">
@@ -365,8 +434,8 @@
 | กลุ่มระบบ | ตัวอย่าง |
 | --- | --- |
 | Academic & Learning | ระบบทะเบียนกลาง (Regis), SIS RMUTL, e-Regis, Moodle, ระบบภาระงานสอน |
-| Human Resources | HR, e-Profile, RMUTL Check-in, IDP |
-| Administration & Finance | Lanna e-Office, e-Asset, e-Expense, e-Finance, e-Post |
+| Human Resources | HR, Payroll, e-Profile, RMUTL Check-in, IDP |
+| Administration & Finance | Lanna e-Office, e-Asset, e-Expense, e-GP, e-Reserve, e-Finance (แผนพัฒนา), e-Post |
 | Research & Strategy | e-Research, e-IP, PTS RMUTL, IQA |
 | Web & Digital Tools | Web CMS, RMUTL Phonebook, URL Shortener, QR Code Generator, Q-Print |
 
