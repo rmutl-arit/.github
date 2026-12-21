@@ -273,6 +273,77 @@
     </td>
     <td align="center" valign="top" width="50%">
       <br>
+      <a href="https://q-print.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/printer.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>Q-Print RMUTL</strong>
+      </a>
+      <br><br>
+      บริการงานพิมพ์อัจฉริยะและติดตามคิวงานพิมพ์สำหรับบุคลากรเฉพาะเขตพื้นที่เชียงใหม่
+      <br><br>
+      <a href="https://q-print.rmutl.ac.th/"><strong>เข้าสู่ระบบ Q-Print &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://link.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/link-2.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL URL Shortener</strong>
+      </a>
+      <br><br>
+      ย่อลิงก์เว็บไซต์ให้สั้น จดจำง่าย และสะดวกต่อการนำไปเผยแพร่
+      <br><br>
+      <a href="https://link.rmutl.ac.th/"><strong>เริ่มสร้างลิงก์สั้น &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://qr.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/qr-code.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>RMUTL QR Code Generator</strong>
+      </a>
+      <br><br>
+      สร้างและปรับแต่ง QR Code สำหรับลิงก์ ข้อความ และข้อมูลติดต่อ
+      <br><br>
+      <a href="https://qr.rmutl.ac.th/"><strong>สร้าง QR Code &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://hr.rmutl.ac.th/employee">
+        <img src="https://api.iconify.design/lucide/user-round-cog.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>IDP RMUTL</strong>
+      </a>
+      <br><br>
+      จัดทำและติดตามแผนพัฒนาบุคลากรรายบุคคลผ่านระบบบริหารงานบุคคล HR RMUTL
+      <br><br>
+      <a href="https://hr.rmutl.ac.th/employee"><strong>เข้าสู่ HR เพื่อจัดการ IDP &rarr;</strong></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://iqa.rmutl.ac.th/">
+        <img src="https://api.iconify.design/lucide/clipboard-check.svg?color=%23b98030" width="48" height="48" alt="">
+        <br>
+        <strong>IQA RMUTL</strong>
+      </a>
+      <br><br>
+      ระบบสารสนเทศเพื่อการดำเนินงานและติดตามการประกันคุณภาพการศึกษา
+      <br><br>
+      <a href="https://iqa.rmutl.ac.th/"><strong>เข้าสู่ระบบ IQA &rarr;</strong></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <br>
       <a href="https://help.rmutl.ac.th/">
         <img src="https://api.iconify.design/lucide/headset.svg?color=%23b98030" width="48" height="48" alt="">
         <br>
@@ -297,7 +368,7 @@
 | Human Resources | HR, e-Profile, RMUTL Check-in, IDP |
 | Administration & Finance | Lanna e-Office, e-Asset, e-Expense, e-Finance, e-Post |
 | Research & Strategy | e-Research, e-IP, PTS RMUTL, IQA |
-| Web & Digital Tools | Web CMS, RMUTL Phonebook, URL Shortener, QR Code Generator |
+| Web & Digital Tools | Web CMS, RMUTL Phonebook, URL Shortener, QR Code Generator, Q-Print |
 
 [เข้าสู่ศูนย์รวมบริการทั้งหมด (RMUTL e-Service) →](https://e-service.rmutl.ac.th/)
 
